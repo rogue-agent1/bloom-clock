@@ -1,6 +1,11 @@
 # bloom-clock
-Bloom clock for distributed systems. Zero dependencies.
+
+Bloom clock (distributed timestamp).
+
+Zero dependencies. Python 3.8+.
+
+## Usage
+
 ```bash
-python3 bloom_clock.py
+python3 bloom_clock.py --help
 ```
-🎯 Tool #400!
